@@ -1,0 +1,1 @@
+[gestionar dinero en efectivo de restaurantes](https://www.prosegur.es/prosegursmartcash/sectores/restaurantes)
